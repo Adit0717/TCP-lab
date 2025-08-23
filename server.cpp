@@ -32,7 +32,7 @@ int main () {
     */
 
     // Ignore SIGPIPE signal when client closes connection
-    // SIGNAL CLOSED PIPE Indicator~ SIGPIPE
+    // SIGNAL CLOSED PIPE Indicator ~ SIGPIPE
     signal(SIGPIPE, SIG_IGN);
 
     int listen_fd = socket(AF_INET, SOCK_STREAM, 0);
